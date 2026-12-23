@@ -1,0 +1,343 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ZYTHER | Beyond the Ordinary</title>
+
+    <meta name="description" content="ZYTHER — Beyond the Ordinary. Um projeto Discord criado para ir além do comum.">
+
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        html {
+            scroll-behavior: smooth;
+        }
+
+        body {
+            background: #080812;
+            color: #f4f4ff;
+            font-family: Arial, Helvetica, sans-serif;
+            overflow-x: hidden;
+        }
+
+        body::before {
+            content: "";
+            position: fixed;
+            inset: 0;
+            background:
+                radial-gradient(circle at 20% 20%, #5721a533, transparent 35%),
+                radial-gradient(circle at 80% 70%, #005eff22, transparent 35%);
+            pointer-events: none;
+            z-index: -1;
+        }
+
+        header {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding: 25px 10%;
+            border-bottom: 1px solid #ffffff12;
+        }
+
+        .logo {
+            font-size: 25px;
+            font-weight: 900;
+            letter-spacing: 4px;
+            color: #a879ff;
+        }
+
+        nav a {
+            color: #aaaac5;
+            text-decoration: none;
+            margin-left: 25px;
+            transition: 0.3s;
+        }
+
+        nav a:hover {
+            color: #a879ff;
+        }
+
+        .hero {
+            min-height: 85vh;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            justify-content: center;
+            text-align: center;
+            padding: 40px 20px;
+        }
+
+        .tag {
+            color: #a879ff;
+            border: 1px solid #a879ff55;
+            background: #a879ff10;
+            padding: 10px 20px;
+            border-radius: 30px;
+            font-size: 13px;
+            letter-spacing: 2px;
+            margin-bottom: 30px;
+        }
+
+        h1 {
+            font-size: clamp(55px, 12vw, 110px);
+            font-weight: 900;
+            letter-spacing: 8px;
+            background: linear-gradient(90deg, #8b5cf6, #42baff);
+            -webkit-background-clip: text;
+            background-clip: text;
+            color: transparent;
+            animation: glow 4s infinite alternate;
+        }
+
+        .subtitle {
+            color: #aaaac5;
+            font-size: 22px;
+            letter-spacing: 5px;
+            margin-top: 10px;
+        }
+
+        .description {
+            max-width: 600px;
+            color: #8888a8;
+            line-height: 1.8;
+            margin-top: 30px;
+        }
+
+        .buttons {
+            margin-top: 40px;
+            display: flex;
+            gap: 15px;
+            flex-wrap: wrap;
+            justify-content: center;
+        }
+
+        .button {
+            padding: 15px 30px;
+            border-radius: 8px;
+            text-decoration: none;
+            font-weight: bold;
+            transition: 0.3s;
+        }
+
+        .primary {
+            background: linear-gradient(90deg, #8b5cf6, #387bff);
+            color: white;
+            box-shadow: 0 0 25px #7545ff33;
+        }
+
+        .secondary {
+            border: 1px solid #44445e;
+            color: #ccccdf;
+        }
+
+        .button:hover {
+            transform: translateY(-4px);
+            box-shadow: 0 0 30px #7545ff55;
+        }
+
+        section {
+            padding: 90px 10%;
+            text-align: center;
+        }
+
+        .section-title {
+            font-size: 35px;
+            margin-bottom: 20px;
+        }
+
+        .section-description {
+            color: #8888a8;
+            max-width: 600px;
+            margin: 0 auto 45px;
+            line-height: 1.8;
+        }
+
+        .cards {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+            gap: 20px;
+        }
+
+        .card {
+            background: #10101e;
+            border: 1px solid #ffffff12;
+            border-radius: 15px;
+            padding: 35px 25px;
+            transition: 0.3s;
+        }
+
+        .card:hover {
+            transform: translateY(-8px);
+            border-color: #8b5cf666;
+            box-shadow: 0 0 35px #8b5cf611;
+        }
+
+        .card h3 {
+            color: #a879ff;
+            margin-bottom: 15px;
+        }
+
+        .card p {
+            color: #8888a8;
+            line-height: 1.7;
+        }
+
+        .status {
+            display: inline-block;
+            margin-top: 25px;
+            padding: 8px 16px;
+            border-radius: 20px;
+            background: #a879ff15;
+            border: 1px solid #a879ff44;
+            color: #b99aff;
+            font-size: 13px;
+        }
+
+        footer {
+            border-top: 1px solid #ffffff12;
+            text-align: center;
+            padding: 30px 20px;
+            color: #666680;
+            font-size: 13px;
+        }
+
+        @keyframes glow {
+            from {
+                filter: drop-shadow(0 0 5px #8b5cf633);
+            }
+            to {
+                filter: drop-shadow(0 0 25px #387bff66);
+            }
+        }
+
+        @media (max-width: 600px) {
+            header {
+                flex-direction: column;
+                gap: 20px;
+            }
+
+            nav a {
+                margin: 0 8px;
+                font-size: 13px;
+            }
+
+            .subtitle {
+                font-size: 15px;
+                letter-spacing: 3px;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+    <header>
+        <div class="logo">ZYTHER</div>
+
+        <nav>
+            <a href="#inicio">Início</a>
+            <a href="#sobre">Sobre</a>
+            <a href="#recursos">Recursos</a>
+            <a href="#projeto">Projeto</a>
+        </nav>
+    </header>
+
+    <main>
+        <section class="hero" id="inicio">
+            <div class="tag">NEXT GENERATION PROJECT</div>
+
+            <h1>ZYTHER</h1>
+
+            <p class="subtitle">BEYOND THE ORDINARY</p>
+
+            <p class="description">
+                Mais do que um bot. Uma nova experiência.
+                Conheça o ZYTHER, um projeto Discord desenvolvido
+                para explorar novas possibilidades e ir além do comum.
+            </p>
+
+            <div class="buttons">
+                <a class="button primary"
+                   href="https://github.com/"
+                   target="_blank">
+                    Explorar GitHub
+                </a>
+
+                <a class="button secondary" href="#sobre">
+                    Descobrir o projeto
+                </a>
+            </div>
+
+            <div class="status">● Projeto em desenvolvimento</div>
+        </section>
+
+        <section id="sobre">
+            <h2 class="section-title">Sobre o ZYTHER</h2>
+
+            <p class="section-description">
+                Uma iniciativa focada em tecnologia, automação
+                e experiências inteligentes dentro do Discord.
+                Construído com Python e evoluindo constantemente.
+            </p>
+        </section>
+
+        <section id="recursos">
+            <h2 class="section-title">Recursos</h2>
+
+            <p class="section-description">
+                Funcionalidades criadas para tornar o projeto
+                mais completo e interessante.
+            </p>
+
+            <div class="cards">
+                <div class="card">
+                    <h3>XP & Ranking</h3>
+                    <p>Sistema de experiência, níveis e classificação de usuários.</p>
+                </div>
+
+                <div class="card">
+                    <h3>Conquistas</h3>
+                    <p>Um sistema de recompensas para reconhecer o progresso.</p>
+                </div>
+
+                <div class="card">
+                    <h3>Moderação</h3>
+                    <p>Ferramentas para auxiliar na organização do servidor.</p>
+                </div>
+
+                <div class="card">
+                    <h3>Python</h3>
+                    <p>Projeto desenvolvido usando Python e discord.py.</p>
+                </div>
+            </div>
+        </section>
+
+        <section id="projeto">
+            <h2 class="section-title">Beyond the Ordinary.</h2>
+
+            <p class="section-description">
+                O ZYTHER está apenas começando.
+                Acompanhe o desenvolvimento e descubra
+                o que vem pela frente.
+            </p>
+
+            <a class="button primary"
+               href="https://github.com/"
+               target="_blank">
+                Ver no GitHub
+            </a>
+        </section>
+    </main>
+
+    <footer>
+        © 2026 ZYTHER — Beyond the Ordinary.
+        Criado com Python, criatividade e tecnologia.
+    </footer>
+
+</body>
+</html>
