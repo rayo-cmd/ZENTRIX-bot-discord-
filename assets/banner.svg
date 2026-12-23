@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="280" viewBox="0 0 900 280">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#09090f"/>
+      <stop offset="100%" stop-color="#24104f"/>
+    </linearGradient>
+  </defs>
+  <rect width="900" height="280" rx="20" fill="url(#bg)"/>
+  <circle cx="750" cy="100" r="130" fill="#8b5cf6" opacity=".12"/>
+  <text x="450" y="125" font-family="Arial" font-size="62" font-weight="bold" fill="#a78bfa" text-anchor="middle">ZYTHER</text>
+  <text x="450" y="175" font-family="Arial" font-size="22" fill="#e2e8f0" text-anchor="middle">BEYOND THE ORDINARY</text>
+  <text x="450" y="220" font-family="monospace" font-size="14" fill="#64748b" text-anchor="middle">INTELLIGENCE • TECHNOLOGY • INNOVATION</text>
+</svg>
