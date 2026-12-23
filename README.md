@@ -1,3 +1,4 @@
+![ZYTHER Banner](assets/banner.svg)
 <div align="center">
 
 # ⚡ ZYTHER
